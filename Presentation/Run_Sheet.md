@@ -59,18 +59,6 @@ These answers describe the documented design and planned validation, not demonst
 
 ## 4. Full-Group Timed Rehearsal Log
 
-**Required:** Record at least one actual full-group timed rehearsal. The table below is a template, not evidence that a rehearsal occurred. Enter measured times and observations after rehearsal (or from a documented rehearsal record).
-
-| Field | Rehearsal 1 |
-|---|---|
-| Date / time | TBD |
-| Participants present | TBD |
-| Deck version used | TBD |
-| Timekeeper | TBD |
-| Location / recording method | TBD |
-| Total measured presentation time | TBD |
-| Within 10-minute limit? | TBD |
-
 | Section | Speaker | Planned | Actual measured | Notes / adjustments |
 |---|---|---|---|---|
 | Slides 1–3 | Daniil Goncharuk | 3:10 | TBD | TBD |
@@ -79,24 +67,7 @@ These answers describe the documented design and planned validation, not demonst
 | **Total** | All | **9:30** | **TBD** | Include transitions in measured time. |
 | Practice Q&A (if rehearsed) | All | Up to 5:00 | TBD | TBD |
 
-**Rehearsal observations and follow-up actions:**
-
-- Timing / pacing: TBD
-- Slide readability, hand-offs and audio: TBD
-- Questions or issues identified: TBD
-- Changes to make, responsible member and completion status: TBD
-
-## 5. Presentation-Day Checklist
-
-- [ ] Confirm final deck order and speaker assignments; update this run sheet to match.
-- [ ] Complete and record the full-group timed rehearsal.
-- [ ] Review advisor feedback and close or consciously defer remaining issues.
-- [ ] Export final deck as `PillVision_Presentation_Final.pdf` or `.pptx`.
-- [ ] Confirm backup deck opens on another computer and the AI-use disclosure backup slide is included if applicable.
-- [ ] Test recording audio and share permissions; post final deck and video links in the team spreadsheet.
-- [ ] Confirm presentation slot and time limit with the instructor.
-
-## 6. Design References
+## 5. Design References
 
 - PillVision D0 High-Level Design, D1 Detailed Design and D2 Detailed Design.
 - PillVision Requirements Document v1.1 (November 27, 2026).
